@@ -674,13 +674,13 @@
         "uuid": "f3e618e8-c52a-4513-ba20-d314e97904f9"
       }
     ],
-    "used_designators": "#PWR1-7",
+    "used_designators": "#FLG1-2",
     "variants": []
   },
   "sheets": [
     [
       "f3e618e8-c52a-4513-ba20-d314e97904f9",
-      "frog"
+      "pcb_files"
     ]
   ],
   "text_variables": {},

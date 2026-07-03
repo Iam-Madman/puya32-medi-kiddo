@@ -8,8 +8,8 @@ Administering medicine to toddlers on a strict schedule can be challenging. Medi
 
 ### Key Features
 *   **Ultra-low Cost:** Powered by the budget-friendly Puya PY32F002A (ARM Cortex-M0+).
-*   **Simple Visual UI:** 3 onboard LEDs to indicate status (e.g., Safe / Waiting / Action Required or Dose 1 / Dose 2 / Dose 3).
-*   **Custom Hardware Design:** Includes native PCB design files and ERC (Electrical Rules Check) fixes.
-*   **Efficient Firmware:** Written natively in C/Assembly with lightweight build system options (CMake/Makefile).
+*   **Simple Visual UI:** 3 onboard LEDs to indicate status
+*   **Custom Hardware Design:** Includes native PCB design files
+*   **Efficient Firmware:** Written natively in C/Assembly with lightweight build system options 
 
 ---
